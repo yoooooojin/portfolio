@@ -65,7 +65,7 @@ const sookwalk: ProjectDetail = {
       title: "Firestore 동기화",
       points: [
         "50걸음 누적 · 3분 경과 · 목표 달성 중 하나라도 해당할 때만 업로드해 쓰기 횟수 절감",
-        "트랜잭션과 FieldValue.increment로 단과대 · 학과 랭킹 걸음 수 누적",
+        "랭킹에 더하는 값을 오늘 누적 걸음에서 차이값으로 고쳐 중복 집계 해결 (랭킹 누적 · 순위 계산은 팀원 구현)",
         "재설치 시 로컬과 서버 기록 중 큰 값을 택해 걸음 기록 복구",
       ],
     },
@@ -101,7 +101,7 @@ const sookwalk: ProjectDetail = {
       ],
       solution: [
         "마지막 업로드 이후 늘어난 걸음 수(차이값)만 더하도록 변경",
-        "Firestore 트랜잭션과 FieldValue.increment로 여러 사용자가 동시에 더해도 값이 꼬이지 않게 처리",
+        "랭킹 누적은 팀원이 만든 트랜잭션 · FieldValue.increment 함수를 그대로 쓰고, 넘기는 값만 바꿈",
       ],
       code: `// Before: 업로드마다 오늘 누적 걸음을 통째로 더함
 stepRepository.addStepsToCollegeAndDepartment(todayAddedTotal)
@@ -152,7 +152,7 @@ stepRepository.addStepsToCollegeAndDepartment(stepDiff)`,
   ],
 
   learned: [
-    "첫 앱 프로젝트였지만, 센서에서 받은 데이터가 로컬 DB를 거쳐 서버와 랭킹까지 이어지는 전체 흐름을 직접 설계하며 프론트와 백엔드가 어떻게 연결되는지 이해했습니다.",
+    "첫 앱 프로젝트였지만, 센서에서 받은 데이터가 로컬 DB를 거쳐 서버까지 이어지는 흐름을 직접 설계하고 팀원이 만든 랭킹과 연결하며 프론트와 백엔드가 어떻게 연결되는지 이해했습니다.",
     "누적값을 더할 때는 '무엇을 기준으로 한 차이인지'를 명확히 해야 같은 데이터가 중복 집계되지 않는다는 것을 배웠습니다.",
     "여러 동기화 작업을 한 흐름에 묶으면 하나의 실패가 전체로 번진다는 것을 경험하고, 작업마다 실패를 격리하는 습관을 들였습니다.",
   ],
