@@ -7,7 +7,7 @@ const shhpoil: ProjectDetail = {
   tagline:
     "내가 본 회차까지만 보여주는 스포일러 판정 에이전트 (쉿스포)\nTRILLION AGENT AI HACKATHON 2026 Track 1 우승",
   period: "2026.11 · 해커톤",
-  team: "2명 · Queentillion (관찰 · 행동 · 학습 1 · 판단 엔진 1)",
+  team: "2명 · Queentillion · 팀장 (관찰 · 행동 · 학습 1 · 판단 엔진 1)",
   role: "에이전트의 관찰 · 행동 · 학습 단계 · 사이트별 어댑터 · 엔진 장애 대응 · 개발용 가짜 엔진 · 댓글 수집 도구",
   stack: [
     {
@@ -86,7 +86,7 @@ const shhpoil: ProjectDetail = {
     {
       title: "개발 · 평가 도구",
       points: [
-        "판단 엔진과 같은 요청 · 응답 형식(/judge · /report · /health)으로 동작하는 Python 가짜 엔진을 만들어, 엔진 완성 전부터 확장 개발을 병행",
+        "팀장으로 관심 분야에 맞춰 역할을 확장(관찰 · 행동 · 학습)과 엔진(판단)으로 나누고, 첫날 엔진과의 요청 · 응답 형식(/judge · /health)을 정해 같은 형식의 Python 가짜 엔진을 만들어, 엔진 완성 전부터 확장 개발을 병행",
         "YouTube Data API로 실제 댓글을 모아 라벨링용 CSV를 만드는 수집기, TVmaze 방영 일정 조회 구현",
         "에이전트의 관찰 · 판단 · 행동 · 학습 단계를 로그로 기록하고 내려받는 기능 구현",
       ],
