@@ -70,7 +70,7 @@ export const jobs: Job[] = [
     tab: "Research Project",
     title: "Researcher",
     org: "Industry–Academia Project",
-    range: "2026.09 — Present",
+    range: "2026.09 — 2026.11",
     points: [
       "패션 동일 상품 검색 연구에서 텍스트 파트 담당",
       "Qwen3-VL로 상품 속성과 서술을 생성해 BGE-M3로 임베딩하고 이미지 검색과 결합, test에서 mAP@10 +4.0%p (95% 구간 +2.0~+6.1%p)",
